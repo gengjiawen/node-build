@@ -86,7 +86,9 @@ ENV PATH=/usr/lib/ccache:$PATH
 # Install fkill via system npm so every user can access it from /usr/local/bin.
 RUN n lts && npm i -g n yarn pnpm npm@11 fkill-cli
 RUN ln -sfn "$(which 7zz)" /usr/local/bin/7z \
-    && ln -sfn /home/linuxbrew/.linuxbrew/bin/mihomo /usr/local/bin/mihomo
+    && ln -sfn /home/linuxbrew/.linuxbrew/bin/mihomo /usr/local/bin/mihomo \
+    && ln -sfn /home/linuxbrew/.linuxbrew/bin/meow /usr/local/bin/meow \
+    && ln -sfn /home/linuxbrew/.linuxbrew/bin/meow-cli /usr/local/bin/meow-cli
 
 # install google chrome
 RUN apt-get update \
